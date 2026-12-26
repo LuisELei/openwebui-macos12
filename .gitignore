@@ -1,0 +1,9 @@
+# Open WebUI runtime data (never commit)
+.webui_secret_key
+webui.db
+*.db
+*.log
+.env
+.venv/
+__pycache__/
+.DS_Store
